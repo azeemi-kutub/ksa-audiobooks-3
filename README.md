@@ -5,3 +5,4 @@ The voice is computer generated.
 
 - تجلیات (`tajalliyat/`), 101 chapters
 - اسم اعظم (`ism-e-azam/`), 64 chapters
+- ایک سو ایک اولیاء اللہ خواتین (`101-auliya-allah-khawateen/`), 176 chapters
