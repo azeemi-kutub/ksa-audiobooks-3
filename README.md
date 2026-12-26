@@ -10,3 +10,4 @@ The voice is computer generated.
 - ذات کا عرفان (`zaat-ka-irfan/`), 41 chapters
 - وقت (`waqt/`), 48 chapters
 - روح کی پکار (`rooh-ki-pukar/`), 102 chapters
+- محبوب بغل میں (`mehboob-baghal-mein/`), 17 chapters
