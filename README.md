@@ -8,3 +8,4 @@ The voice is computer generated.
 - ایک سو ایک اولیاء اللہ خواتین (`101-auliya-allah-khawateen/`), 176 chapters
 - صدائے جرس (`sada-e-jaras/`), 68 chapters
 - ذات کا عرفان (`zaat-ka-irfan/`), 41 chapters
+- وقت (`waqt/`), 48 chapters
