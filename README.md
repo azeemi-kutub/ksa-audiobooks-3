@@ -4,3 +4,4 @@ Chapter audio for [Azeemi Kutub](https://azeemi-kutub.github.io/), where the boo
 The voice is computer generated.
 
 - تجلیات (`tajalliyat/`), 101 chapters
+- اسم اعظم (`ism-e-azam/`), 64 chapters
