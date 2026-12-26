@@ -11,3 +11,4 @@ The voice is computer generated.
 - وقت (`waqt/`), 48 chapters
 - روح کی پکار (`rooh-ki-pukar/`), 102 chapters
 - محبوب بغل میں (`mehboob-baghal-mein/`), 17 chapters
+- بچوں کے محمد ﷺ جلد سوم (`bachon-ke-muhammad-3/`), 8 chapters
