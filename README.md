@@ -7,3 +7,4 @@ The voice is computer generated.
 - اسم اعظم (`ism-e-azam/`), 64 chapters
 - ایک سو ایک اولیاء اللہ خواتین (`101-auliya-allah-khawateen/`), 176 chapters
 - صدائے جرس (`sada-e-jaras/`), 68 chapters
+- ذات کا عرفان (`zaat-ka-irfan/`), 41 chapters
