@@ -9,3 +9,4 @@ The voice is computer generated.
 - صدائے جرس (`sada-e-jaras/`), 68 chapters
 - ذات کا عرفان (`zaat-ka-irfan/`), 41 chapters
 - وقت (`waqt/`), 48 chapters
+- روح کی پکار (`rooh-ki-pukar/`), 102 chapters
