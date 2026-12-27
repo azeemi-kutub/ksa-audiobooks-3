@@ -13,3 +13,4 @@ The voice is computer generated.
 - محبوب بغل میں (`mehboob-baghal-mein/`), 17 chapters
 - بچوں کے محمد ﷺ جلد سوم (`bachon-ke-muhammad-3/`), 8 chapters
 - بڑے بچوں کے لئے (`baray-bachon-ke-liye/`), 65 chapters
+- حضرت لوط علیہ السلام (`hazrat-loot/`), 1 chapters
