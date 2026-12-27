@@ -16,4 +16,5 @@ The voice is computer generated.
 - حضرت ادریس علیہ السلام (`hazrat-idrees/`), 1 chapters
 - حضرت نوح علیہ السلام (`hazrat-nooh/`), 1 chapters
 - حضرت لوط علیہ السلام (`hazrat-loot/`), 1 chapters
+- حضرت یعقوب علیہ السلام (`hazrat-yaqoob/`), 1 chapters
 - حضرت یوسف علیہ السلام (`hazrat-yousuf/`), 1 chapters
